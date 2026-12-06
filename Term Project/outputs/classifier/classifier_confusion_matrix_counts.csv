@@ -1,0 +1,5 @@
+,predicted_informational_support,predicted_reassurance_support,predicted_personal_experience,predicted_critical_evaluation
+actual_informational_support,10,12,27,0
+actual_reassurance_support,4,45,13,0
+actual_personal_experience,9,10,45,0
+actual_critical_evaluation,2,9,9,0
